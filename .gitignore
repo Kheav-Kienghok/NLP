@@ -1,0 +1,4 @@
+ASR/data/*
+*.vscode
+data/*
+glove_data/*
